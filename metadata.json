@@ -1,0 +1,6 @@
+{
+  "name": "QuadBite - Hệ thống quản lý & bán đồ ăn nhanh",
+  "description": "Hệ thống quản lý và bán hàng trực tuyến toàn diện cho cửa hàng đồ ăn nhanh QuadBite với đầy đủ phân quyền Khách hàng, Nhân viên, Quản trị viên và Chủ cửa hàng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
